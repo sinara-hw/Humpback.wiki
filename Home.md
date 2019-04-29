@@ -13,3 +13,7 @@ All SBCs have access to FPGA configuration pins so they can load the FPGA direct
 All dedicated pins were connected to individual FPGA pins. 
 
 ![Humpback](Humpback_v1.0_top_small.jpg)
+
+# Usage, firmware, gateware
+
+* Scripts and notes on [usage with OrangePi](https://github.com/airwoodix/sinara-humpback-notes)
