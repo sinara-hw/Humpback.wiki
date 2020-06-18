@@ -1,6 +1,12 @@
+# Humpback
+
 Humpback is general purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA, one upstream  and 2 downstream EEM ports.
 
-It has same ICE40HX8K-CT256 FPGA as Banker
+Design files (schematics, PCB layouts, BOMs) can be found at [Humpback/releases](https://github.com/sinara-hw/Humpback/releases).
+
+## Overview
+
+It has same ICE40HX8K-CT256 FPGA as [Banker](https://github.com/sinara-hw/Banker/wiki)
 It provides support for:
 
 - Nucleo 144 (compatible with Arduino), e.g. with a STM32H743 (400 MHz, Ethernet, same as in stabilizer) or STM32F429 (also popular, Ethernet).
