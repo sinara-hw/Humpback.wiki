@@ -25,3 +25,4 @@ All dedicated pins were connected to individual FPGA pins.
 
 * Scripts and notes on [usage with OrangePi](https://github.com/airwoodix/sinara-humpback-notes)
 * [Flashing via I2C](https://github.com/quartiq/kasli-i2c/blob/master/flash_banker.py)
+* Example firmware: [MQTT-controlled RF generator with Urukul](https://git.m-labs.hk/M-Labs/humpback-dds)
